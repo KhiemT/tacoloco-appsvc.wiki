@@ -1,0 +1,22 @@
+Welcome to the tacoloco-appsvc wiki!
+
+
+POST URL http://localhost:8081/api/v1/shopping-carts/total-price
+
+Payload: 
+
+{
+   "items":[
+      {
+         "product":"VEGGIE1",
+         "quantity":3
+      }
+   ]
+}
+
+HTTP 200 OK Response
+
+{
+   "totalPrice": 7.5
+}
+
